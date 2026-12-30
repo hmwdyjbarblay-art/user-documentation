@@ -1,0 +1,24 @@
+# Type restrictions  
+Flat public function <Tu> (): MyList<Tu>T where = MyList<Tu> {    
+Throw a new exception ('Not applied");  
+}
+}
+```
+", of the 'intahna" type, we can create a list from 'Flatten>>" lists, then call 'MyList<MyList<int>". Here's another example: MyList<int Tell her to get "
+hack
+> { MyList<Together 
+> Where Tu> (): MyList<Tu is a compressed general function < { T = ?Tu
+Throw a new exception ('Not applied");  
+}
+}
+```
+where the constraint allows multiple constraints to be supported; just separate the constraints using commas. Example:
+.1 Do not extract any excerpts
+Category Ma<T> {  
+, MyInterface as a T-interface where foo (T $x) functions as one of my other interfaces.
+}
+```
+If one method overrides another that has declared ‖, it is necessary to declare it again where there are constraints.
+these constraints, but only if they are actually used by the dominant method. (It's right and reasonable to ask for less than the mainstream method.
+## Execution of runtime
+The runtime behavior of general constraints (including those for deleted and modified types) is described in the section [Implement functions/03-type--05Type] (../). where the constraints of the sentence enforcement.md are checked by a type checker, but not executed at runtime.
